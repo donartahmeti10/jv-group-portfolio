@@ -1,0 +1,33 @@
+@import url('https://example.invalid');
+
+body::-webkit-scrollbar {
+  width: 10px;
+  @media (max-width: 1475px) {
+    width: 9px;
+  }
+}
+
+body::-webkit-scrollbar-track {
+  background: rgb(226, 226, 226);
+  border-radius: 1px;
+}
+body::-webkit-scrollbar-thumb {
+  background-color: #DC2626;
+  border-radius: 1px;
+}
+
+video::-webkit-media-controls {
+  display: none !important;
+}
+
+video::-moz-media-controls {
+  display: none !important;
+}
+
+video::-ms-media-controls {
+  display: none !important;
+}
+
+video::-webkit-media-controls-start-playback-button {
+    display: none;
+}
